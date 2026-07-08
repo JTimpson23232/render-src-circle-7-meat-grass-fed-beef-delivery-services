@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://circle-7-meat-grass-fed-beef-delivery-services.onrender.com/sitemap.xml
